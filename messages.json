@@ -1,0 +1,235 @@
+{
+    "sam_tany": [],
+    "bob_tany": [],
+    "bob_elll": [
+        {
+            "sender": "elll",
+            "text": "hiii",
+            "timestamp": "2025-04-24T07:26:14.163432Z"
+        }
+    ],
+    "ell_tany": [
+        {
+            "sender": "tany",
+            "file": "1b3105736d1542b7b64d516f2d70ff94.jpeg",
+            "file_type": "jpeg"
+        }
+    ],
+    "elll_tany": [],
+    "bob_ell": [
+        {
+            "sender": "bob",
+            "file": "f593c18643dc45839f21a01789ef9fac.jpeg",
+            "file_type": "jpeg"
+        }
+    ],
+    "Clementine_Rishi": [
+        {
+            "sender": "Rishi",
+            "text": "hii",
+            "timestamp": "2025-04-23T06:16:54.711500Z"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Hi! I'm here to chat with you.",
+            "timestamp": "2025-04-23T06:16:54.711500Z"
+        },
+        {
+            "sender": "Rishi",
+            "text": "what is your name?",
+            "timestamp": "2025-04-23T06:17:53.549386Z"
+        },
+        {
+            "sender": "Clementine",
+            "text": "I don't have all the answers, but I'm here to listen!",
+            "timestamp": "2025-04-23T06:17:53.549386Z"
+        }
+    ],
+    "Clementine_rishi": [
+        {
+            "sender": "rishi",
+            "text": "hii"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Hey there! How can I help you today? \ud83d\ude0a"
+        },
+        {
+            "sender": "rishi",
+            "text": "wassup?"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Let me think about that..."
+        },
+        {
+            "sender": "rishi",
+            "text": "hiii"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Hi! I'm here to chat with you."
+        }
+    ],
+    "Clementine_babatunde": [
+        {
+            "sender": "babatunde",
+            "text": "hii"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Hi! I'm here to chat with you."
+        },
+        {
+            "sender": "babatunde",
+            "text": "how are you?"
+        },
+        {
+            "sender": "Clementine",
+            "text": "I don't have all the answers, but I'm here to listen!"
+        },
+        {
+            "sender": "babatunde",
+            "text": "hiii"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Hey there! How can I help you today? \ud83d\ude0a"
+        },
+        {
+            "sender": "babatunde",
+            "text": "hii"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Hey there! How can I help you today? \ud83d\ude0a"
+        },
+        {
+            "sender": "babatunde",
+            "text": "what is your name"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Keep going, I'm listening!"
+        },
+        {
+            "sender": "babatunde",
+            "text": "hii",
+            "timestamp": "2025-04-22T21:43:05.359491Z"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Hey there! How can I help you today? \ud83d\ude0a",
+            "timestamp": "2025-04-22T21:43:05.359491Z"
+        }
+    ],
+    "Clementine_Rohith": [
+        {
+            "sender": "Rohith",
+            "text": "hii"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Hello! What's on your mind?"
+        }
+    ],
+    "Rohith_babatunde": [
+        {
+            "sender": "babatunde",
+            "text": "hii"
+        }
+    ],
+    "babatunde_tany": [
+        {
+            "sender": "babatunde",
+            "text": "hii"
+        },
+        {
+            "sender": "babatunde",
+            "text": "hiii",
+            "timestamp": "2025-04-22T21:42:07.676427Z"
+        },
+        {
+            "sender": "babatunde",
+            "text": "wassup?",
+            "timestamp": "2025-04-22T21:42:18.699306Z"
+        }
+    ],
+    "Rishi_sam": [
+        {
+            "sender": "Rishi",
+            "text": "hiii",
+            "timestamp": "2025-04-23T06:16:18.789482Z"
+        }
+    ],
+    "Rishi_bob": [
+        {
+            "sender": "Rishi",
+            "file": "f01f20ee0e594ee98369c4bc4a1882ee.jpg",
+            "file_type": "jpg",
+            "timestamp": "2025-04-23T06:19:00.609857Z"
+        }
+    ],
+    "Clementine_tany": [
+        {
+            "sender": "tany",
+            "text": "hii",
+            "timestamp": "2025-04-23T16:36:52.499543Z"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Hi! I'm here to chat with you.",
+            "timestamp": "2025-04-23T16:36:52.499802Z"
+        },
+        {
+            "sender": "tany",
+            "text": "ok",
+            "timestamp": "2025-04-23T16:37:06.267347Z"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Oh, really? Tell me more!",
+            "timestamp": "2025-04-23T16:37:06.267376Z"
+        },
+        {
+            "sender": "tany",
+            "text": "how are you",
+            "timestamp": "2025-04-23T16:37:23.599457Z"
+        },
+        {
+            "sender": "Clementine",
+            "text": "Keep going, I'm listening!",
+            "timestamp": "2025-04-23T16:37:23.599485Z"
+        }
+    ],
+    "Rishi_tany": [
+        {
+            "sender": "Rishi",
+            "text": "wassup?",
+            "timestamp": "2025-04-23T15:34:21.133887Z"
+        },
+        {
+            "sender": "Rishi",
+            "text": "hiii",
+            "timestamp": "2025-04-23T15:41:48.473026Z"
+        },
+        {
+            "sender": "Rishi",
+            "text": "heyyy",
+            "timestamp": "2025-04-23T15:41:52.887736Z"
+        }
+    ],
+    "bob_sam": [
+        {
+            "sender": "sam",
+            "text": "hii",
+            "timestamp": "2025-06-19T06:34:20.169642Z"
+        },
+        {
+            "sender": "sam",
+            "file": "fa0002ed7b554b9ab5316b4fd4ad2854.pdf",
+            "file_type": "pdf",
+            "timestamp": "2025-06-19T06:34:27.989891Z"
+        }
+    ]
+}

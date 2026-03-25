@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>User Profile - {{ username }}</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #0a0a0a;
+            padding: 20px;
+            color: #d8b4fe;
+        }
+        .profile-container {
+            max-width: 400px;
+            margin: 0 auto;
+            background: #4c1d95;
+            padding: 20px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(124,58,237,0.7);
+            text-align: center;
+            color: #d8b4fe;
+        }
+        .profile-pic {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            object-fit: cover;
+            border: 3px solid #7c3aed;
+            margin-bottom: 20px;
+        }
+        input[type="file"] {
+            margin: 15px 0;
+            background: #2e2a4a;
+            color: #d8b4fe;
+            border: 1px solid #7c3aed;
+            border-radius: 5px;
+            padding: 5px;
+        }
+        button {
+            background-color: #7c3aed;
+            color: white;
+            border: none;
+            padding: 10px 25px;
+            border-radius: 20px;
+            cursor: pointer;
+            font-size: 16px;
+            transition: background-color 0.3s ease;
+        }
+        button:hover {
+            background-color: #5b21b6;
+        }
+        a {
+            display: inline-block;
+            margin-top: 15px;
+            color: #d8b4fe;
+            text-decoration: none;
+        }
+        a:hover {
+            text-decoration: underline;
+        }
+    </style>
+</head>
+<body>
+    <div class="profile-container">
+        <h2>User Profile: {{ username }}</h2>
+        {% if profile_pic_url %}
+            <img src="{{ profile_pic_url }}" alt="Profile Picture" class="profile-pic">
+        {% else %}
+            <p>No profile picture uploaded.</p>
+        {% endif %}
+        <form method="POST" enctype="multipart/form-data">
+            <label for="profile_pic">Update Profile Picture:</label><br>
+            <input type="file" name="profile_pic" id="profile_pic" accept=".jpg,.jpeg,.png"><br>
+            <button type="submit">Upload</button>
+        </form>
+        <a href="{{ url_for('select_user', current_user=username) }}">Back to User Selection</a>
+    </div>
+</body>
+</html>

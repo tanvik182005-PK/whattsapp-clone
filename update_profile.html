@@ -1,0 +1,70 @@
+
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Update Profile Picture</title>
+    <style>
+        body {
+            font-family: 'Poppins', sans-serif;
+            background-color: #0a0a0a;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            margin: 0;
+            color: #d8b4fe;
+        }
+        .upload-card {
+            background: #4c1d95;
+            padding: 2rem;
+            border-radius: 15px;
+            box-shadow: 0 4px 10px rgba(124,58,237,0.7);
+            text-align: center;
+            color: #d8b4fe;
+        }
+        input[type="file"] {
+            margin: 20px 0;
+            background: #2e2a4a;
+            color: #d8b4fe;
+            border: 1px solid #7c3aed;
+            border-radius: 5px;
+            padding: 5px;
+        }
+        button, .back-btn {
+            padding: 10px 20px;
+            background-color: #7c3aed;
+            color: white;
+            border: none;
+            border-radius: 25px;
+            cursor: pointer;
+            font-size: 16px;
+            text-decoration: none;
+            display: inline-block;
+            margin-top: 10px;
+            transition: background-color 0.3s ease;
+        }
+        button:hover, .back-btn:hover {
+            background-color: #5b21b6;
+        }
+    </style>
+</head>
+<body>
+
+<div class="upload-card">
+    <h2>Update Your Profile Picture</h2>
+
+    <form method="POST" enctype="multipart/form-data">
+        <input type="hidden" name="username" value="{{ current_user }}">
+        <input type="file" name="profile_pic" required>
+        <br><br>
+        <button type="submit">Upload</button>
+    </form>
+
+    <br>
+    <a class="back-btn" href="{{ url_for('select_user', current_user=current_user) }}">Back to User List</a>
+</div>
+
+</body>
+</html>
